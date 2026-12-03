@@ -4,6 +4,16 @@
 
 > 本项目与原作者无隶属关系，不代表官方发布。仓库仅包含客户端程序，不包含、不提供任何音乐内容或音源。
 
+## 界面预览
+
+<p align="center">
+  <img src="docs/images/home.jpg" alt="主页展示" width="240" />
+  <img src="docs/images/cover-edit.jpg" alt="编辑封面" width="240" />
+  <img src="docs/images/lyric-timing.jpg" alt="时间打轴" width="240" />
+  <br />
+  <sub>主页展示 · 编辑封面 · 时间打轴</sub>
+</p>
+
 ## 目录结构
 
 | 路径 | 内容 | 许可证 |
