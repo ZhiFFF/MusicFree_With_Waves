@@ -1,0 +1,31 @@
+# 依赖
+node_modules/
+**/node_modules/
+
+# Android 构建产物
+android-app/android/.gradle/
+android-app/android/.cxx/
+android-app/android/**/build/
+android-app/android/local.properties
+
+# 桌面端构建产物
+desktop-app/out/
+desktop-app/dist/
+desktop-app/.webpack/
+
+# 安装包与签名
+*.apk
+*.aab
+*.dmg
+*.deb
+*.rpm
+*.exe
+*.nupkg
+*.keystore
+*.jks
+*.hprof
+
+# 杂项
+.DS_Store
+Thumbs.db
+*.log

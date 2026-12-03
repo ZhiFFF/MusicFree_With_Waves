@@ -1,0 +1,16 @@
+/**
+ * MusicFree_With_Waves — 非官方改进版
+ * 上游：MusicFree / MusicFreeDesktop，Copyright (c) maotoumao，AGPL-3.0
+ * 频谱部分改编自 apple-like-waves，Copyright (c) kmgccc，MIT（见 LICENSE-MIT）
+ * 修改：Copyright (c) 2026 ZhiFFF
+ * SPDX-License-Identifier: AGPL-3.0-only
+ * 完整许可与来源说明见仓库根目录 LICENSE、NOTICE.md。
+ */
+.spectrum-capsules {
+    display: block;
+    width: 100%;
+    height: 100%;
+    // 未显式指定 color 时，组件读取此处前景色作为胶囊颜色
+    color: var(--color-text-primary);
+    pointer-events: none;
+}
